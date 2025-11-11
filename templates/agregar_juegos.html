@@ -1,0 +1,19 @@
+<h1>Agregar un nuevo juego</h1>
+<form method="POST">
+    {% csrf_token %}
+    <label for="Nombre">Nombre:</label>
+    <input type="text" id="Nombre" name="Nombre" required><br><br>
+
+    <label for="Genero">Género:</label>
+    <input type="text" id="Genero" name="Genero" required><br><br>
+
+    <label for="Lanzamiento">Año de lanzamiento:</label>
+    <input type="number" id="Lanzamiento" name="Lanzamiento" required><br><br>
+
+    <label for="Guia">Guía:</label>
+    <input type="text" id="Guia" name="Guia" required><br><br>
+
+    <button type="submit">Agregar Juego</button>
+</form>
+<br>
+<a href="/">Volver al inicio</a>

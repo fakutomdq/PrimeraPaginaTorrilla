@@ -1,0 +1,18 @@
+<h1>TorriGames</h1>
+
+{% if juegos %}
+<div class="container">
+    {% for juego in juegos %}
+    <div class="card">
+        <h2>{{ juego.Nombre }}</h2>
+        <p><strong>Género:</strong> {{ juego.Genero }}</p>
+        <p><strong>Lanzamiento:</strong> {{ juego.Lanzamiento }}</p>
+        <p><strong>Guía:</strong> {{ juego.Guia }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="no-juegos">
+    No hay juegos disponibles todavía.
+</div>
+{% endif %}
